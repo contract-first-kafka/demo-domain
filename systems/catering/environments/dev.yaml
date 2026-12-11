@@ -1,0 +1,5 @@
+systemName: catering
+groupId: io.github.contractfirstkafka.demo.catering
+repository:
+  cloneUrl: https://github.com/contract-first-kafka/catering-system.git
+  revision: main
