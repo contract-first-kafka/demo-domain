@@ -1,0 +1,5 @@
+systemName: shipment-verification
+groupId: io.github.contractfirstkafka.demo.shipmentverification
+repository:
+  cloneUrl: https://github.com/contract-first-kafka/shipment-verification-system.git
+  revision: main
