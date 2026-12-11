@@ -19,6 +19,8 @@ spec:
   groupId: io.github.contractfirstkafka.demo
   eventCatalog:
     enabled: true
+    image: registry-quay-quay.apps.cluster-8gnkl.dyn.redhatworkshops.io/openshift_demo-catalog/eventcatalog@sha256:0b80b77f970fa2cf6fee6a21b2edfb8095835328ab5567faf2d43c0f01dbdac1
+    inputDigest: 2cd6459d80a1f2dab55d14a19d798ab51b92972e5ff656d06b583209ffbe830e
   environments:
     order:
       - dev
@@ -27,8 +29,8 @@ spec:
     build: dev
     definitions:
       dev:
-        namespaceSuffix: "-dev"
+        namespaceSuffix: -dev
       test:
-        namespaceSuffix: "-test"
+        namespaceSuffix: -test
       prod:
         namespaceSuffix: ""
