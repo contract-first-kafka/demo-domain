@@ -19,8 +19,8 @@ spec:
   groupId: io.github.contractfirstkafka.demo
   eventCatalog:
     enabled: true
-    image: registry-quay-quay.apps.cluster-8gnkl.dyn.redhatworkshops.io/openshift_demo-catalog/eventcatalog@sha256:05844a2d3c7d43d7ca5f21f471da315fc6dc4b80ad9ee05a411d1d35405f70d1
-    inputDigest: 65aa87aa52baba1300485f96357bfd25950a5abdc0a2eb99261beb57df16e3a3
+    image: registry-quay-quay.apps.cluster-8gnkl.dyn.redhatworkshops.io/openshift_demo-catalog/eventcatalog@sha256:e7d3112cdd3cf8c5211a26daa805bf0440eb2d1d814deae683de7ec8ce124966
+    inputDigest: d3bfb874f2222f1bc529b3e308796c46ef58813d5b785653e92b7038372283cd
   environments:
     order:
       - dev
